@@ -17,7 +17,15 @@ Now lets get started.
 
 Then edit the newly created file content/blog/my-article-name.md with your full title and content.  
 
-Alternatively you can create a folder in the content/blog folder with the slug of the post as the name of the folder. You can have an index.md file inside this folder.
+Alternatively you can create a folder in the content/blog folder with the slug of the post as the name of the folder. You can have an index.md file inside this folder. To display a featured image in content pages, simply drag an image named featured.* (e.g. featured.jpg or featured.png) into your page’s folder.
+```markdown
+# page or post bundle
+content/blog/my-article-name/
+# the file name can be index.md. The post title will be picked up from the **title** field in the front matter
+content/blog/my-article-name/index.md
+# Featured images can be placed like this. Fore more details refer the Note Section below.
+content/blog/my-article-name/featured.jpg
+```
 
 Hugo will automatically generate summaries of posts that appear on the homepage. If you are dissatisfied with an automated summary, you can either limit the summary length by appropriately placing <!--more--> in the article body, or completely override the automated summary by adding a summary parameter to the +++ preamble such that:
 
@@ -26,8 +34,11 @@ Hugo will automatically generate summaries of posts that appear on the homepage.
 To disable commenting for a specific post, you can add disable_comments = true to the post +++ preamble. Or to disable commenting for all posts, you can either set disqusShortname = "" or disable_comments = true in config.toml.
 
 ***
+## Note
 Content can be written using Markdown, LaTeX math, and Hugo Shortcodes. Additionally, HTML may be used for advanced formatting.
 An overview of the most common formatting options can be found here: [Writing Content](https://sourcethemes.com/academic/docs/writing-markdown-latex/)
+
+Some tips on managing different types on content and page contents can be found here: [Managing Content](https://sourcethemes.com/academic/docs/managing-content/)
 
 ***
 
