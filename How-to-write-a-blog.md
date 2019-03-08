@@ -21,7 +21,8 @@ Alternatively you can create a folder in the content/blog folder with the slug o
 
 Hugo will automatically generate summaries of posts that appear on the homepage. If you are dissatisfied with an automated summary, you can either limit the summary length by appropriately placing <!--more--> in the article body, or completely override the automated summary by adding a summary parameter to the +++ preamble such that:
 
-summary = "Summary of my post."
+`summary = "Summary of my post."`  
+
 To disable commenting for a specific post, you can add disable_comments = true to the post +++ preamble. Or to disable commenting for all posts, you can either set disqusShortname = "" or disable_comments = true in config.toml.
 
 ***
