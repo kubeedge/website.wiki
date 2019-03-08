@@ -8,5 +8,5 @@ The documentation for the KubeEdge project can be found at [https://docs.kubeedg
 * Contribute to the website
 * Guides  
   * [How to write a blog](How-to-write-a-blog)
-  * [How to change the home page slides](how-to-slider)
+  * [How to change the home page slides](How-to-change-the-Home-Page-Slider)
 
