@@ -24,6 +24,12 @@ Hugo will automatically generate summaries of posts that appear on the homepage.
 summary = "Summary of my post."
 To disable commenting for a specific post, you can add disable_comments = true to the post +++ preamble. Or to disable commenting for all posts, you can either set disqusShortname = "" or disable_comments = true in config.toml.
 
+***
+Content can be written using Markdown, LaTeX math, and Hugo Shortcodes. Additionally, HTML may be used for advanced formatting.
+An overview of the most common formatting options can be found here: [Writing Content](https://sourcethemes.com/academic/docs/writing-markdown-latex/)
+
+***
+
 ## Mandatory fields  
 
 The front matter for a blog post looks something like this:  
