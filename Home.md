@@ -7,6 +7,6 @@ The documentation for the KubeEdge project can be found at [https://docs.kubeedg
 # Table of Contents
 * Contribute to the website
 * Guides  
-  * [How to write a blog](How-to-write-blog)
+  * [How to write a blog](How-to-write-a-blog)
   * [How to change the home page slides](how-to-slider)
 
