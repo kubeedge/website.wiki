@@ -1,0 +1,1 @@
+How to write a blog story and add it to the website.
