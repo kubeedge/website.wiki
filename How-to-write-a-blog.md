@@ -17,7 +17,7 @@ Now lets get started.
 
 Then edit the newly created file content/blog/my-article-name.md with your full title and content.  
 
-Alternatively you can create a folder in the content/blog folder with the slug of the post as the name of the folder.
+Alternatively you can create a folder in the content/blog folder with the slug of the post as the name of the folder. You can have an index.md file inside this folder.
 
 Hugo will automatically generate summaries of posts that appear on the homepage. If you are dissatisfied with an automated summary, you can either limit the summary length by appropriately placing <!--more--> in the article body, or completely override the automated summary by adding a summary parameter to the +++ preamble such that:
 
